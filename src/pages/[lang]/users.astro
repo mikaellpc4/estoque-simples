@@ -1,0 +1,26 @@
+---
+import { env } from "cloudflare:workers";
+import { Navbar } from "../../components/Navbar";
+import { UserManager } from "../../components/UserManager";
+import { getCurrentUser } from "../../lib/auth";
+import { getLangFromUrl, useTranslations } from "../../i18n/utils";
+import { ui, defaultLang } from "../../i18n/ui";
+import Layout from "../../layouts/Layout.astro";
+
+const lang = getLangFromUrl(Astro.url);
+const t = useTranslations(lang);
+const messages = ui[lang] || ui[defaultLang];
+const currentUser = await getCurrentUser(env.DB, Astro.request);
+if (!currentUser) return Astro.redirect(`/${lang}/login`);
+---
+
+<Layout>
+  <Navbar t={t} lang={lang} userName={currentUser.name} />
+  <main class="max-w-[90rem] mx-auto px-3 sm:px-4 py-6">
+    <div class="mb-6">
+      <h1 class="text-2xl font-semibold tracking-tight">{t("users.title")}</h1>
+      <p class="mt-1 text-sm text-muted-foreground">{t("users.subtitle")}</p>
+    </div>
+    <UserManager messages={messages} client:load />
+  </main>
+</Layout>

@@ -1,0 +1,1014 @@
+{
+  "metadata": {
+    "sourceFile": "/mnt/c/Users/mikae/Downloads/EXTOQUE.xlsx",
+    "exportedAt": "2026-07-01T13:42:15",
+    "notes": "JSON gerado apenas para importação futura; nenhum dado foi inserido no banco.",
+    "defaultCategoryCode": "IMPORTADO-EXTOQUE"
+  },
+  "categories": [
+    {
+      "id": "cat_importado_extoque",
+      "code": "IMPORTADO-EXTOQUE",
+      "name": "Importado EXTOQUE",
+      "description": "Categoria padrão para itens importados da planilha EXTOQUE.xlsx"
+    }
+  ],
+  "products": [
+    {
+      "id": "prod_61dc95d5c6d7",
+      "code": "B7112ZN",
+      "rawCode": "B7112ZN",
+      "generatedCode": false,
+      "name": "CORR EMB SF ET 30 CM",
+      "description": null,
+      "unit": "UNITÁRIO",
+      "minimumStock": 10,
+      "currentStockFromSheet": 22,
+      "location": null,
+      "categoryCode": "IMPORTADO-EXTOQUE",
+      "source": {
+        "sheet": "CADASTRO",
+        "row": 7
+      }
+    },
+    {
+      "id": "prod_b64c65d57bd6",
+      "code": "B3108ZN",
+      "rawCode": "B3108ZN",
+      "generatedCode": false,
+      "name": "CORR EMB SF ET 35 CM",
+      "description": null,
+      "unit": "UNITÁRIO",
+      "minimumStock": 20,
+      "currentStockFromSheet": 36,
+      "location": null,
+      "categoryCode": "IMPORTADO-EXTOQUE",
+      "source": {
+        "sheet": "CADASTRO",
+        "row": 8
+      }
+    },
+    {
+      "id": "prod_679987ff0260",
+      "code": "EXT-00009",
+      "rawCode": null,
+      "generatedCode": true,
+      "name": "CORR EMB SF ET 40 CM",
+      "description": null,
+      "unit": "UNITÁRIO",
+      "minimumStock": 10,
+      "currentStockFromSheet": 24,
+      "location": null,
+      "categoryCode": "IMPORTADO-EXTOQUE",
+      "source": {
+        "sheet": "CADASTRO",
+        "row": 9
+      }
+    },
+    {
+      "id": "prod_fcf0ee14ae36",
+      "code": "B3308ZN",
+      "rawCode": "B3308ZN",
+      "generatedCode": false,
+      "name": "CORR EMB SF ET 45 CM",
+      "description": null,
+      "unit": "UNITÁRIO",
+      "minimumStock": 20,
+      "currentStockFromSheet": 71,
+      "location": null,
+      "categoryCode": "IMPORTADO-EXTOQUE",
+      "source": {
+        "sheet": "CADASTRO",
+        "row": 10
+      }
+    },
+    {
+      "id": "prod_97d5786b6c5d",
+      "code": "B3108ZN-DUP-11",
+      "rawCode": "B3108ZN",
+      "generatedCode": true,
+      "name": "CORR EMB SF ET 50 CM",
+      "description": null,
+      "unit": "UNITÁRIO",
+      "minimumStock": 10,
+      "currentStockFromSheet": 30,
+      "location": null,
+      "categoryCode": "IMPORTADO-EXTOQUE",
+      "source": {
+        "sheet": "CADASTRO",
+        "row": 11
+      }
+    },
+    {
+      "id": "prod_c04dfa098ce6",
+      "code": "A9543NI",
+      "rawCode": "A9543NI",
+      "generatedCode": false,
+      "name": "CJ DOB CH0 3F AL",
+      "description": null,
+      "unit": "UNITÁRIO",
+      "minimumStock": 20,
+      "currentStockFromSheet": 100,
+      "location": null,
+      "categoryCode": "IMPORTADO-EXTOQUE",
+      "source": {
+        "sheet": "CADASTRO",
+        "row": 12
+      }
+    },
+    {
+      "id": "prod_1240b49d9830",
+      "code": "A9503NI",
+      "rawCode": "A9503NI",
+      "generatedCode": false,
+      "name": "CJ DOB CH0 3F BX",
+      "description": null,
+      "unit": "UNITÁRIO",
+      "minimumStock": 50,
+      "currentStockFromSheet": 400,
+      "location": null,
+      "categoryCode": "IMPORTADO-EXTOQUE",
+      "source": {
+        "sheet": "CADASTRO",
+        "row": 13
+      }
+    },
+    {
+      "id": "prod_9851b0f31be4",
+      "code": "B7110ZN",
+      "rawCode": "B7110ZN",
+      "generatedCode": false,
+      "name": "CORR TEL H45 SF 25 CM",
+      "description": null,
+      "unit": "UNITÁRIO",
+      "minimumStock": 10,
+      "currentStockFromSheet": 20,
+      "location": null,
+      "categoryCode": "IMPORTADO-EXTOQUE",
+      "source": {
+        "sheet": "CADASTRO",
+        "row": 14
+      }
+    },
+    {
+      "id": "prod_878e099de4b0",
+      "code": "B7112ZN-DUP-15",
+      "rawCode": "B7112ZN",
+      "generatedCode": true,
+      "name": "CORR TEL H45 SF 30 CM",
+      "description": null,
+      "unit": "UNITÁRIO",
+      "minimumStock": 10,
+      "currentStockFromSheet": 25,
+      "location": null,
+      "categoryCode": "IMPORTADO-EXTOQUE",
+      "source": {
+        "sheet": "CADASTRO",
+        "row": 15
+      }
+    },
+    {
+      "id": "prod_a9a40fbd6f86",
+      "code": "B7114ZN",
+      "rawCode": "B7114ZN",
+      "generatedCode": false,
+      "name": "CORR TEL H45 SF 35 CM",
+      "description": null,
+      "unit": "UNITÁRIO",
+      "minimumStock": 30,
+      "currentStockFromSheet": 40,
+      "location": null,
+      "categoryCode": "IMPORTADO-EXTOQUE",
+      "source": {
+        "sheet": "CADASTRO",
+        "row": 16
+      }
+    },
+    {
+      "id": "prod_0cd8cdf34d5b",
+      "code": "B7118ZN",
+      "rawCode": "B7118ZN",
+      "generatedCode": false,
+      "name": "CORR TEL H45 SF 45 CM",
+      "description": null,
+      "unit": "UNITÁRIO",
+      "minimumStock": 30,
+      "currentStockFromSheet": 70,
+      "location": null,
+      "categoryCode": "IMPORTADO-EXTOQUE",
+      "source": {
+        "sheet": "CADASTRO",
+        "row": 17
+      }
+    },
+    {
+      "id": "prod_7a2f17323cdb",
+      "code": "EXT-00018",
+      "rawCode": null,
+      "generatedCode": true,
+      "name": "CORR TEL H COMUM 30 CM",
+      "description": null,
+      "unit": "UNITÁRIO",
+      "minimumStock": 10,
+      "currentStockFromSheet": 6,
+      "location": null,
+      "categoryCode": "IMPORTADO-EXTOQUE",
+      "source": {
+        "sheet": "CADASTRO",
+        "row": 18
+      }
+    },
+    {
+      "id": "prod_51e7683d57ea",
+      "code": "EXT-00019",
+      "rawCode": null,
+      "generatedCode": true,
+      "name": "CORR TEL H COMUM 35 CM",
+      "description": null,
+      "unit": "UNITÁRIO",
+      "minimumStock": 20,
+      "currentStockFromSheet": 74,
+      "location": null,
+      "categoryCode": "IMPORTADO-EXTOQUE",
+      "source": {
+        "sheet": "CADASTRO",
+        "row": 19
+      }
+    },
+    {
+      "id": "prod_d4b843a59f16",
+      "code": "EXT-00020",
+      "rawCode": null,
+      "generatedCode": true,
+      "name": "CORR TEL H COMUM 45 CM",
+      "description": null,
+      "unit": "UNITÁRIO",
+      "minimumStock": 30,
+      "currentStockFromSheet": 41,
+      "location": null,
+      "categoryCode": "IMPORTADO-EXTOQUE",
+      "source": {
+        "sheet": "CADASTRO",
+        "row": 20
+      }
+    },
+    {
+      "id": "prod_618592d97599",
+      "code": "EXT-00021",
+      "rawCode": null,
+      "generatedCode": true,
+      "name": "PISTON 60",
+      "description": null,
+      "unit": "UNITÁRIO",
+      "minimumStock": 20,
+      "currentStockFromSheet": 95,
+      "location": null,
+      "categoryCode": "IMPORTADO-EXTOQUE",
+      "source": {
+        "sheet": "CADASTRO",
+        "row": 21
+      }
+    },
+    {
+      "id": "prod_9119994c62fd",
+      "code": "EXT-00022",
+      "rawCode": null,
+      "generatedCode": true,
+      "name": "PISTON 80",
+      "description": null,
+      "unit": "UNITÁRIO",
+      "minimumStock": 20,
+      "currentStockFromSheet": 44,
+      "location": null,
+      "categoryCode": "IMPORTADO-EXTOQUE",
+      "source": {
+        "sheet": "CADASTRO",
+        "row": 22
+      }
+    },
+    {
+      "id": "prod_4c50b22d78fe",
+      "code": "EXT-00023",
+      "rawCode": null,
+      "generatedCode": true,
+      "name": "PISTON 100",
+      "description": null,
+      "unit": "UNITÁRIO",
+      "minimumStock": 10,
+      "currentStockFromSheet": 7,
+      "location": null,
+      "categoryCode": "IMPORTADO-EXTOQUE",
+      "source": {
+        "sheet": "CADASTRO",
+        "row": 23
+      }
+    },
+    {
+      "id": "prod_789f68ad5102",
+      "code": "02211CI",
+      "rawCode": "02211CI",
+      "generatedCode": false,
+      "name": "RODIZIL 35",
+      "description": null,
+      "unit": "UNITÁRIO",
+      "minimumStock": 10,
+      "currentStockFromSheet": 60,
+      "location": null,
+      "categoryCode": "IMPORTADO-EXTOQUE",
+      "source": {
+        "sheet": "CADASTRO",
+        "row": 24
+      }
+    },
+    {
+      "id": "prod_7ecf1a912c52",
+      "code": "01312CI",
+      "rawCode": "01312CI",
+      "generatedCode": false,
+      "name": "RODIZIL FIXO 50",
+      "description": null,
+      "unit": "UNITÁRIO",
+      "minimumStock": 5,
+      "currentStockFromSheet": 20,
+      "location": null,
+      "categoryCode": "IMPORTADO-EXTOQUE",
+      "source": {
+        "sheet": "CADASTRO",
+        "row": 25
+      }
+    },
+    {
+      "id": "prod_ef986dfec56a",
+      "code": "ML",
+      "rawCode": "ML",
+      "generatedCode": false,
+      "name": "CAVILHA 30",
+      "description": null,
+      "unit": "UNITÁRIO",
+      "minimumStock": 200,
+      "currentStockFromSheet": 5000,
+      "location": null,
+      "categoryCode": "IMPORTADO-EXTOQUE",
+      "source": {
+        "sheet": "CADASTRO",
+        "row": 26
+      }
+    },
+    {
+      "id": "prod_a5dd6a9a90c6",
+      "code": "L1060ZN",
+      "rawCode": "L1060ZN",
+      "generatedCode": false,
+      "name": "TAMBOFIX NINI",
+      "description": null,
+      "unit": "UNITÁRIO",
+      "minimumStock": 80,
+      "currentStockFromSheet": 500,
+      "location": null,
+      "categoryCode": "IMPORTADO-EXTOQUE",
+      "source": {
+        "sheet": "CADASTRO",
+        "row": 27
+      }
+    },
+    {
+      "id": "prod_17a0c879ef58",
+      "code": "EXT-00028",
+      "rawCode": null,
+      "generatedCode": true,
+      "name": "EXT-00028",
+      "description": null,
+      "unit": "UNITÁRIO",
+      "minimumStock": 0,
+      "currentStockFromSheet": 0,
+      "location": null,
+      "categoryCode": "IMPORTADO-EXTOQUE",
+      "source": {
+        "sheet": "CADASTRO",
+        "row": 28
+      }
+    }
+  ],
+  "movements": [
+    {
+      "id": "mov_f348ccdb7d37",
+      "document": "EXTOQUE-ENTRADA-7",
+      "productCode": "B7112ZN",
+      "customerName": "COMPRA",
+      "responsibleName": null,
+      "quantity": 22,
+      "type": "ENTRADA",
+      "notes": "15 SINCRONIZADA",
+      "movementDate": "2026-06-02",
+      "source": {
+        "sheet": "ENTRADA",
+        "row": 7,
+        "rawCode": "B7112ZN",
+        "item": "CORR EMB SF ET 30 CM"
+      }
+    },
+    {
+      "id": "mov_8dc9194ca526",
+      "document": "EXTOQUE-ENTRADA-8",
+      "productCode": "B3108ZN",
+      "customerName": "COMPRA",
+      "responsibleName": null,
+      "quantity": 36,
+      "type": "ENTRADA",
+      "notes": null,
+      "movementDate": "2026-06-02",
+      "source": {
+        "sheet": "ENTRADA",
+        "row": 8,
+        "rawCode": "B3108ZN",
+        "item": "CORR EMB SF ET 35 CM"
+      }
+    },
+    {
+      "id": "mov_149bf42e3240",
+      "document": "EXTOQUE-ENTRADA-9",
+      "productCode": "EXT-00009",
+      "customerName": "COMPRA",
+      "responsibleName": null,
+      "quantity": 24,
+      "type": "ENTRADA",
+      "notes": "03 SINCRONIZADA",
+      "movementDate": "2026-06-02",
+      "source": {
+        "sheet": "ENTRADA",
+        "row": 9,
+        "rawCode": "0",
+        "item": "CORR EMB SF ET 40 CM"
+      }
+    },
+    {
+      "id": "mov_1fe569902b60",
+      "document": "EXTOQUE-ENTRADA-10",
+      "productCode": "B3308ZN",
+      "customerName": "COMPRA",
+      "responsibleName": null,
+      "quantity": 71,
+      "type": "ENTRADA",
+      "notes": null,
+      "movementDate": "2026-06-02",
+      "source": {
+        "sheet": "ENTRADA",
+        "row": 10,
+        "rawCode": "B3308ZN",
+        "item": "CORR EMB SF ET 45 CM"
+      }
+    },
+    {
+      "id": "mov_a304fc270110",
+      "document": "EXTOQUE-ENTRADA-11",
+      "productCode": "B3108ZN-DUP-11",
+      "customerName": "COMPRA",
+      "responsibleName": null,
+      "quantity": 30,
+      "type": "ENTRADA",
+      "notes": null,
+      "movementDate": "2026-06-06",
+      "source": {
+        "sheet": "ENTRADA",
+        "row": 11,
+        "rawCode": "B3108ZN",
+        "item": "CORR EMB SF ET 50 CM"
+      }
+    },
+    {
+      "id": "mov_95d006a0f4e9",
+      "document": "EXTOQUE-ENTRADA-12",
+      "productCode": "A9543NI",
+      "customerName": "COMPRA",
+      "responsibleName": null,
+      "quantity": 100,
+      "type": "ENTRADA",
+      "notes": null,
+      "movementDate": "2026-06-04",
+      "source": {
+        "sheet": "ENTRADA",
+        "row": 12,
+        "rawCode": "A9543NI",
+        "item": "CJ DOB CH0 3F AL"
+      }
+    },
+    {
+      "id": "mov_4eb21ed560ec",
+      "document": "EXTOQUE-ENTRADA-13",
+      "productCode": "A9503NI",
+      "customerName": "COMPRA",
+      "responsibleName": null,
+      "quantity": 400,
+      "type": "ENTRADA",
+      "notes": null,
+      "movementDate": "2026-06-04",
+      "source": {
+        "sheet": "ENTRADA",
+        "row": 13,
+        "rawCode": "A9503NI",
+        "item": "CJ DOB CH0 3F BX"
+      }
+    },
+    {
+      "id": "mov_42fd68a819a2",
+      "document": "EXTOQUE-ENTRADA-14",
+      "productCode": "B7110ZN",
+      "customerName": "COMPRA",
+      "responsibleName": null,
+      "quantity": 20,
+      "type": "ENTRADA",
+      "notes": null,
+      "movementDate": "2026-06-05",
+      "source": {
+        "sheet": "ENTRADA",
+        "row": 14,
+        "rawCode": "B7110ZN",
+        "item": "CORR TEL H45 SF 25 CM"
+      }
+    },
+    {
+      "id": "mov_7d3377343700",
+      "document": "EXTOQUE-ENTRADA-15",
+      "productCode": "B7112ZN-DUP-15",
+      "customerName": "COMPRA",
+      "responsibleName": null,
+      "quantity": 25,
+      "type": "ENTRADA",
+      "notes": null,
+      "movementDate": "2026-06-05",
+      "source": {
+        "sheet": "ENTRADA",
+        "row": 15,
+        "rawCode": "B7112ZN",
+        "item": "CORR TEL H45 SF 30 CM"
+      }
+    },
+    {
+      "id": "mov_53b8df8b9358",
+      "document": "EXTOQUE-ENTRADA-16",
+      "productCode": "B7114ZN",
+      "customerName": "COMPRA",
+      "responsibleName": null,
+      "quantity": 40,
+      "type": "ENTRADA",
+      "notes": null,
+      "movementDate": "2026-06-05",
+      "source": {
+        "sheet": "ENTRADA",
+        "row": 16,
+        "rawCode": "B7114ZN",
+        "item": "CORR TEL H45 SF 35 CM"
+      }
+    },
+    {
+      "id": "mov_eebb23b52fc7",
+      "document": "EXTOQUE-ENTRADA-17",
+      "productCode": "B7118ZN",
+      "customerName": "COMPRA",
+      "responsibleName": null,
+      "quantity": 70,
+      "type": "ENTRADA",
+      "notes": null,
+      "movementDate": "2026-06-06",
+      "source": {
+        "sheet": "ENTRADA",
+        "row": 17,
+        "rawCode": "B7118ZN",
+        "item": "CORR TEL H45 SF 45 CM"
+      }
+    },
+    {
+      "id": "mov_68bf5dab7423",
+      "document": "EXTOQUE-ENTRADA-18",
+      "productCode": "EXT-00018",
+      "customerName": "COMPRA",
+      "responsibleName": null,
+      "quantity": 6,
+      "type": "ENTRADA",
+      "notes": null,
+      "movementDate": "2026-06-06",
+      "source": {
+        "sheet": "ENTRADA",
+        "row": 18,
+        "rawCode": "0",
+        "item": "CORR TEL H COMUM 30 CM"
+      }
+    },
+    {
+      "id": "mov_c2f027a10ccf",
+      "document": "EXTOQUE-ENTRADA-19",
+      "productCode": "EXT-00019",
+      "customerName": "COMPRA",
+      "responsibleName": null,
+      "quantity": 74,
+      "type": "ENTRADA",
+      "notes": null,
+      "movementDate": "2026-06-07",
+      "source": {
+        "sheet": "ENTRADA",
+        "row": 19,
+        "rawCode": "0",
+        "item": "CORR TEL H COMUM 35 CM"
+      }
+    },
+    {
+      "id": "mov_59f92e842bdd",
+      "document": "EXTOQUE-ENTRADA-20",
+      "productCode": "EXT-00020",
+      "customerName": "COMPRA",
+      "responsibleName": null,
+      "quantity": 41,
+      "type": "ENTRADA",
+      "notes": null,
+      "movementDate": "2026-06-08",
+      "source": {
+        "sheet": "ENTRADA",
+        "row": 20,
+        "rawCode": "0",
+        "item": "CORR TEL H COMUM 45 CM"
+      }
+    },
+    {
+      "id": "mov_c743ca4bf5cf",
+      "document": "EXTOQUE-ENTRADA-21",
+      "productCode": "EXT-00021",
+      "customerName": "COMPRA",
+      "responsibleName": null,
+      "quantity": 95,
+      "type": "ENTRADA",
+      "notes": null,
+      "movementDate": "2026-06-08",
+      "source": {
+        "sheet": "ENTRADA",
+        "row": 21,
+        "rawCode": "0",
+        "item": "PISTON 60"
+      }
+    },
+    {
+      "id": "mov_528325ad7b03",
+      "document": "EXTOQUE-ENTRADA-22",
+      "productCode": "EXT-00022",
+      "customerName": "COMPRA",
+      "responsibleName": null,
+      "quantity": 44,
+      "type": "ENTRADA",
+      "notes": null,
+      "movementDate": "2026-06-08",
+      "source": {
+        "sheet": "ENTRADA",
+        "row": 22,
+        "rawCode": "0",
+        "item": "PISTON 80"
+      }
+    },
+    {
+      "id": "mov_77eaeb622b39",
+      "document": "EXTOQUE-ENTRADA-23",
+      "productCode": "EXT-00023",
+      "customerName": "COMPRA",
+      "responsibleName": null,
+      "quantity": 7,
+      "type": "ENTRADA",
+      "notes": null,
+      "movementDate": "2026-06-09",
+      "source": {
+        "sheet": "ENTRADA",
+        "row": 23,
+        "rawCode": "0",
+        "item": "PISTON 100"
+      }
+    },
+    {
+      "id": "mov_478a2f6ac2dd",
+      "document": "EXTOQUE-ENTRADA-24",
+      "productCode": "02211CI",
+      "customerName": "COMPRA",
+      "responsibleName": null,
+      "quantity": 60,
+      "type": "ENTRADA",
+      "notes": null,
+      "movementDate": "2026-06-09",
+      "source": {
+        "sheet": "ENTRADA",
+        "row": 24,
+        "rawCode": "02211CI",
+        "item": "RODIZIL 35"
+      }
+    },
+    {
+      "id": "mov_3b4dc9d3568b",
+      "document": "EXTOQUE-ENTRADA-25",
+      "productCode": "01312CI",
+      "customerName": "COMPRA",
+      "responsibleName": null,
+      "quantity": 20,
+      "type": "ENTRADA",
+      "notes": null,
+      "movementDate": null,
+      "source": {
+        "sheet": "ENTRADA",
+        "row": 25,
+        "rawCode": "01312CI",
+        "item": "RODIZIL FIXO 50"
+      }
+    },
+    {
+      "id": "mov_4dc908339858",
+      "document": "EXTOQUE-ENTRADA-26",
+      "productCode": "ML",
+      "customerName": "COMPRA",
+      "responsibleName": null,
+      "quantity": 5000,
+      "type": "ENTRADA",
+      "notes": null,
+      "movementDate": null,
+      "source": {
+        "sheet": "ENTRADA",
+        "row": 26,
+        "rawCode": "ML",
+        "item": "CAVILHA 30"
+      }
+    },
+    {
+      "id": "mov_c71498a0a8bb",
+      "document": "EXTOQUE-ENTRADA-27",
+      "productCode": "L1060ZN",
+      "customerName": "COMPRA",
+      "responsibleName": null,
+      "quantity": 500,
+      "type": "ENTRADA",
+      "notes": null,
+      "movementDate": null,
+      "source": {
+        "sheet": "ENTRADA",
+        "row": 27,
+        "rawCode": "L1060ZN",
+        "item": "TAMBOFIX NINI"
+      }
+    }
+  ],
+  "issues": [
+    {
+      "type": "generated_product_code",
+      "sheet": "CADASTRO",
+      "row": 9,
+      "message": "Código ausente ou zero; gerado código temporário para importação posterior.",
+      "generatedCode": "EXT-00009",
+      "name": "CORR EMB SF ET 40 CM"
+    },
+    {
+      "type": "duplicate_product_code",
+      "sheet": "CADASTRO",
+      "row": 11,
+      "message": "Código duplicado na planilha; código temporário gerado para manter unicidade no JSON.",
+      "originalCode": "B3108ZN",
+      "generatedCode": "B3108ZN-DUP-11",
+      "firstRow": 8,
+      "name": "CORR EMB SF ET 50 CM"
+    },
+    {
+      "type": "duplicate_product_code",
+      "sheet": "CADASTRO",
+      "row": 15,
+      "message": "Código duplicado na planilha; código temporário gerado para manter unicidade no JSON.",
+      "originalCode": "B7112ZN",
+      "generatedCode": "B7112ZN-DUP-15",
+      "firstRow": 7,
+      "name": "CORR TEL H45 SF 30 CM"
+    },
+    {
+      "type": "generated_product_code",
+      "sheet": "CADASTRO",
+      "row": 18,
+      "message": "Código ausente ou zero; gerado código temporário para importação posterior.",
+      "generatedCode": "EXT-00018",
+      "name": "CORR TEL H COMUM 30 CM"
+    },
+    {
+      "type": "generated_product_code",
+      "sheet": "CADASTRO",
+      "row": 19,
+      "message": "Código ausente ou zero; gerado código temporário para importação posterior.",
+      "generatedCode": "EXT-00019",
+      "name": "CORR TEL H COMUM 35 CM"
+    },
+    {
+      "type": "generated_product_code",
+      "sheet": "CADASTRO",
+      "row": 20,
+      "message": "Código ausente ou zero; gerado código temporário para importação posterior.",
+      "generatedCode": "EXT-00020",
+      "name": "CORR TEL H COMUM 45 CM"
+    },
+    {
+      "type": "generated_product_code",
+      "sheet": "CADASTRO",
+      "row": 21,
+      "message": "Código ausente ou zero; gerado código temporário para importação posterior.",
+      "generatedCode": "EXT-00021",
+      "name": "PISTON 60"
+    },
+    {
+      "type": "generated_product_code",
+      "sheet": "CADASTRO",
+      "row": 22,
+      "message": "Código ausente ou zero; gerado código temporário para importação posterior.",
+      "generatedCode": "EXT-00022",
+      "name": "PISTON 80"
+    },
+    {
+      "type": "generated_product_code",
+      "sheet": "CADASTRO",
+      "row": 23,
+      "message": "Código ausente ou zero; gerado código temporário para importação posterior.",
+      "generatedCode": "EXT-00023",
+      "name": "PISTON 100"
+    },
+    {
+      "type": "generated_product_code",
+      "sheet": "CADASTRO",
+      "row": 28,
+      "message": "Código ausente ou zero; gerado código temporário para importação posterior.",
+      "generatedCode": "EXT-00028",
+      "name": null
+    },
+    {
+      "type": "skipped_movement_without_quantity",
+      "sheet": "SAÍDA",
+      "row": 7,
+      "message": "Movimentação ignorada porque a quantidade está vazia ou inválida.",
+      "item": "CORR EMB SF ET 30 CM",
+      "rawCode": "B7112ZN"
+    },
+    {
+      "type": "skipped_movement_without_quantity",
+      "sheet": "SAÍDA",
+      "row": 8,
+      "message": "Movimentação ignorada porque a quantidade está vazia ou inválida.",
+      "item": "CORR EMB SF ET 35 CM",
+      "rawCode": "B3108ZN"
+    },
+    {
+      "type": "skipped_movement_without_quantity",
+      "sheet": "SAÍDA",
+      "row": 9,
+      "message": "Movimentação ignorada porque a quantidade está vazia ou inválida.",
+      "item": "CORR EMB SF ET 40 CM",
+      "rawCode": "0"
+    },
+    {
+      "type": "skipped_movement_without_quantity",
+      "sheet": "SAÍDA",
+      "row": 10,
+      "message": "Movimentação ignorada porque a quantidade está vazia ou inválida.",
+      "item": "CORR EMB SF ET 45 CM",
+      "rawCode": "B3308ZN"
+    },
+    {
+      "type": "skipped_movement_without_quantity",
+      "sheet": "SAÍDA",
+      "row": 11,
+      "message": "Movimentação ignorada porque a quantidade está vazia ou inválida.",
+      "item": "CORR EMB SF ET 50 CM",
+      "rawCode": "B3108ZN"
+    },
+    {
+      "type": "skipped_movement_without_quantity",
+      "sheet": "SAÍDA",
+      "row": 12,
+      "message": "Movimentação ignorada porque a quantidade está vazia ou inválida.",
+      "item": "CJ DOB CH0 3F AL",
+      "rawCode": "A9543NI"
+    },
+    {
+      "type": "skipped_movement_without_quantity",
+      "sheet": "SAÍDA",
+      "row": 13,
+      "message": "Movimentação ignorada porque a quantidade está vazia ou inválida.",
+      "item": "CJ DOB CH0 3F BX",
+      "rawCode": "A9503NI"
+    },
+    {
+      "type": "skipped_movement_without_quantity",
+      "sheet": "SAÍDA",
+      "row": 14,
+      "message": "Movimentação ignorada porque a quantidade está vazia ou inválida.",
+      "item": "CORR TEL H45 SF 25 CM",
+      "rawCode": "B7110ZN"
+    },
+    {
+      "type": "skipped_movement_without_quantity",
+      "sheet": "SAÍDA",
+      "row": 15,
+      "message": "Movimentação ignorada porque a quantidade está vazia ou inválida.",
+      "item": "CORR TEL H45 SF 30 CM",
+      "rawCode": "B7112ZN"
+    },
+    {
+      "type": "skipped_movement_without_quantity",
+      "sheet": "SAÍDA",
+      "row": 16,
+      "message": "Movimentação ignorada porque a quantidade está vazia ou inválida.",
+      "item": "CORR TEL H45 SF 35 CM",
+      "rawCode": "B7114ZN"
+    },
+    {
+      "type": "skipped_movement_without_quantity",
+      "sheet": "SAÍDA",
+      "row": 17,
+      "message": "Movimentação ignorada porque a quantidade está vazia ou inválida.",
+      "item": "CORR TEL H45 SF 45 CM",
+      "rawCode": "B7118ZN"
+    },
+    {
+      "type": "skipped_movement_without_quantity",
+      "sheet": "SAÍDA",
+      "row": 18,
+      "message": "Movimentação ignorada porque a quantidade está vazia ou inválida.",
+      "item": "CORR TEL H COMUM 30 CM",
+      "rawCode": "0"
+    },
+    {
+      "type": "skipped_movement_without_quantity",
+      "sheet": "SAÍDA",
+      "row": 19,
+      "message": "Movimentação ignorada porque a quantidade está vazia ou inválida.",
+      "item": "CORR TEL H COMUM 35 CM",
+      "rawCode": "0"
+    },
+    {
+      "type": "skipped_movement_without_quantity",
+      "sheet": "SAÍDA",
+      "row": 20,
+      "message": "Movimentação ignorada porque a quantidade está vazia ou inválida.",
+      "item": "CORR TEL H COMUM 45 CM",
+      "rawCode": "0"
+    },
+    {
+      "type": "skipped_movement_without_quantity",
+      "sheet": "SAÍDA",
+      "row": 21,
+      "message": "Movimentação ignorada porque a quantidade está vazia ou inválida.",
+      "item": "PISTON 60",
+      "rawCode": "0"
+    },
+    {
+      "type": "skipped_movement_without_quantity",
+      "sheet": "SAÍDA",
+      "row": 22,
+      "message": "Movimentação ignorada porque a quantidade está vazia ou inválida.",
+      "item": "PISTON 80",
+      "rawCode": "0"
+    },
+    {
+      "type": "skipped_movement_without_quantity",
+      "sheet": "SAÍDA",
+      "row": 23,
+      "message": "Movimentação ignorada porque a quantidade está vazia ou inválida.",
+      "item": "PISTON 100",
+      "rawCode": "0"
+    },
+    {
+      "type": "skipped_movement_without_quantity",
+      "sheet": "SAÍDA",
+      "row": 24,
+      "message": "Movimentação ignorada porque a quantidade está vazia ou inválida.",
+      "item": "RODIZIL 35",
+      "rawCode": "02211CI"
+    },
+    {
+      "type": "skipped_movement_without_quantity",
+      "sheet": "SAÍDA",
+      "row": 25,
+      "message": "Movimentação ignorada porque a quantidade está vazia ou inválida.",
+      "item": "RODIZIL FIXO 50",
+      "rawCode": "01312CI"
+    },
+    {
+      "type": "skipped_movement_without_quantity",
+      "sheet": "SAÍDA",
+      "row": 26,
+      "message": "Movimentação ignorada porque a quantidade está vazia ou inválida.",
+      "item": "CAVILHA 30",
+      "rawCode": "ML"
+    },
+    {
+      "type": "skipped_movement_without_quantity",
+      "sheet": "SAÍDA",
+      "row": 27,
+      "message": "Movimentação ignorada porque a quantidade está vazia ou inválida.",
+      "item": "TAMBOFIX NINI",
+      "rawCode": "L1060ZN"
+    }
+  ],
+  "summary": {
+    "categories": 1,
+    "products": 22,
+    "movements": 21,
+    "issues": 31,
+    "generatedProductCodes": 10,
+    "entradaMovements": 21,
+    "saidaMovements": 0
+  }
+}

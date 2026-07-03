@@ -1,0 +1,20 @@
+---
+import { HomePage } from "../../components/HomePage";
+import { Navbar } from "../../components/Navbar";
+import { getLangFromUrl, useTranslations } from "../../i18n/utils";
+import Layout from "../../layouts/Layout.astro";
+import { env } from "cloudflare:workers";
+import { getCurrentUser } from "../../lib/auth";
+
+const lang = getLangFromUrl(Astro.url);
+const t = useTranslations(lang);
+const currentUser = await getCurrentUser(env.DB, Astro.request);
+if (!currentUser) return Astro.redirect(`/${lang}/login`);
+---
+
+<Layout t={t}>
+  <Navbar t={t} lang={lang} userName={currentUser.name} />
+  <main class="max-w-6xl mx-auto px-4 py-8">
+    <HomePage t={t} lang={lang} />
+  </main>
+</Layout>

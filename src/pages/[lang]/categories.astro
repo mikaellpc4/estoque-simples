@@ -1,0 +1,27 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { env } from 'cloudflare:workers';
+import { Navbar } from '../../components/Navbar';
+import { CategoryManager } from '../../components/CategoryManager';
+import { getLangFromUrl, useTranslations } from '../../i18n/utils';
+import { ui, defaultLang } from '../../i18n/ui';
+import { getCurrentUser } from '../../lib/auth';
+
+const lang = getLangFromUrl(Astro.url);
+const t = useTranslations(lang);
+const messages = ui[lang] || ui[defaultLang];
+const currentUser = await getCurrentUser(env.DB, Astro.request);
+if (!currentUser) return Astro.redirect(`/${lang}/login`);
+const editId = Astro.url.searchParams.get("id") || null;
+---
+
+<Layout>
+  <Navbar t={t} lang={lang} userName={currentUser.name} />
+  <main class="max-w-[90rem] mx-auto px-3 sm:px-4 py-6">
+    <CategoryManager
+      messages={messages}
+      editId={editId}
+      client:load
+    />
+  </main>
+</Layout>

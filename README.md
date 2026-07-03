@@ -1,46 +1,35 @@
-# Astro Starter Kit: Basics
+# Estoque Simples
+
+Aplicação Astro/Cloudflare Workers para controle de estoque.
+
+## Desenvolvimento
+
+O banco usado pela aplicação é o binding `DB` configurado em `wrangler.jsonc`.
+O arquivo `.env` não escolhe o banco D1; ele só é carregado como variáveis de
+ambiente comuns.
+
+Para desenvolver usando o banco de produção configurado no Cloudflare D1:
 
 ```sh
-npm create astro@latest -- --template basics
+npm run dev
 ```
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+Esse comando executa `wrangler dev --remote`, então os bindings remotos,
+incluindo o D1 de produção, ficam disponíveis.
 
-## 🚀 Project Structure
+Para desenvolver sem usar o banco de produção:
 
-Inside of your Astro project, you'll see the following folders and files:
-
-```text
-/
-├── public/
-│   └── favicon.svg
-├── src
-│   ├── assets
-│   │   └── astro.svg
-│   ├── components
-│   │   └── Welcome.astro
-│   ├── layouts
-│   │   └── Layout.astro
-│   └── pages
-│       └── index.astro
-└── package.json
+```sh
+npm run dev:local
 ```
 
-To learn more about the folder structure of an Astro project, refer to [our guide on project structure](https://docs.astro.build/en/basics/project-structure/).
+## Comandos
 
-## 🧞 Commands
-
-All commands are run from the root of the project, from a terminal:
-
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+| Comando | Ação |
+| :-- | :-- |
+| `npm install` | Instala dependências |
+| `npm run dev` | Builda e inicia Wrangler com recursos remotos de produção |
+| `npm run dev:local` | Inicia o servidor local do Astro |
+| `npm run build` | Gera o build de produção em `./dist/` |
+| `npm run preview` | Builda e inicia o preview com recursos remotos de produção |
+| `npm run deploy` | Builda e publica no Cloudflare Workers |

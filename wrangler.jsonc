@@ -1,0 +1,30 @@
+{
+	"$schema": "./node_modules/wrangler/config-schema.json",
+	"compatibility_date": "2026-06-30",
+	"compatibility_flags": [
+		"global_fetch_strictly_public",
+		"nodejs_compat"
+	],
+	"name": "estoque-simples",
+	"main": "@astrojs/cloudflare/entrypoints/server",
+	"assets": {
+		"directory": "./dist",
+		"binding": "ASSETS"
+	},
+	"observability": {
+		"enabled": true
+	},
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "estoque-simples-db",
+			"database_id": "42177547-2e06-497a-a9a4-cc9868fbeb7a"
+		}
+	],
+	"kv_namespaces": [
+		{
+			"id": "835037cf2e4e478cb509a36e1c731367",
+			"binding": "SESSION"
+		}
+	]
+}
