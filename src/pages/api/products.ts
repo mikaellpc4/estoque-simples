@@ -94,19 +94,6 @@ export const POST: APIRoute = async ({ request }) => {
       );
     }
 
-    const existing = await db
-      .select()
-      .from(products)
-      .where(and(eq(products.code, code), isNull(products.deletedAt)))
-      .limit(1);
-
-    if (existing.length > 0) {
-      return new Response(JSON.stringify({ error: "Code already exists" }), {
-        status: 409,
-        headers: { "Content-Type": "application/json" },
-      });
-    }
-
     const [row] = await db
       .insert(products)
       .values({
@@ -119,7 +106,9 @@ export const POST: APIRoute = async ({ request }) => {
         location: location || null,
       })
       .returning();
-    return new Response(JSON.stringify(row), {
+
+    const { legacyCode: _legacyCode, ...product } = row;
+    return new Response(JSON.stringify(product), {
       status: 201,
       headers: { "Content-Type": "application/json" },
     });
@@ -178,21 +167,6 @@ export const PUT: APIRoute = async ({ request }) => {
       );
     }
 
-    if (code) {
-      const existing = await db
-        .select()
-        .from(products)
-        .where(and(eq(products.code, code), isNull(products.deletedAt)))
-        .limit(1);
-
-      if (existing.length > 0 && existing[0].id !== id) {
-        return new Response(JSON.stringify({ error: "Code already exists" }), {
-          status: 409,
-          headers: { "Content-Type": "application/json" },
-        });
-      }
-    }
-
     const data: Record<string, unknown> = {};
     if (code !== undefined) data.code = code;
     if (name !== undefined) data.name = name;
@@ -215,7 +189,8 @@ export const PUT: APIRoute = async ({ request }) => {
       });
     }
 
-    return new Response(JSON.stringify(row), {
+    const { legacyCode: _legacyCode, ...product } = row;
+    return new Response(JSON.stringify(product), {
       headers: { "Content-Type": "application/json" },
     });
   } catch (e) {

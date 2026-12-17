@@ -43,7 +43,6 @@
   "product.code_required": "Product code is required.",
   "product.name_required": "Product name is required.",
   "product.category_required": "Select a category for this product.",
-  "product.code_unique": "A product with this code already exists.",
   "product.not_found": "Product was not found. Refresh the page and try again.",
   "product.deleted": "Product deleted",
   "product.created": "Product created",
