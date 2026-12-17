@@ -164,7 +164,6 @@ export function ProductManager({
   };
 
   const getProductError = (status: number) => {
-    if (status === 409) return t("product.code_unique");
     if (status === 404) return t("product.not_found");
     return t("product.error");
   };

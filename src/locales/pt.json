@@ -43,7 +43,6 @@
   "product.code_required": "O código do produto é obrigatório.",
   "product.name_required": "O nome do produto é obrigatório.",
   "product.category_required": "Selecione uma categoria para o produto.",
-  "product.code_unique": "Já existe um produto com este código.",
   "product.not_found": "Produto não encontrado. Atualize a página e tente novamente.",
   "product.deleted": "Produto removido",
   "product.created": "Produto criado",
